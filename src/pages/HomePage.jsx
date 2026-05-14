@@ -82,7 +82,7 @@ export default function HomePage() {
         <section className="hero" id="about">
           <div className="hero__content">
             <h1>
-              Crafting&nbsp;<span>Visionaries</span>
+              Crafting <span>Visionaries</span>
             </h1>
             <p>
               An ecosystem of excellence where cutting-edge research meets creative freedom. Redefine what is possible
